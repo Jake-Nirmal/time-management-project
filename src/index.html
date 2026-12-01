@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>time-app</title>
+  </head>
+  <body>
+      <div class="base">
+        <span class="num" style="--n: 1">1</span>
+        <span class="num" style="--n: 2">2</span>
+        <span class="num" style="--n: 3">3</span>
+        <span class="num" style="--n: 4">4</span>
+        <span class="num" style="--n: 5">5</span>
+        <span class="num" style="--n: 6">6</span>
+        <span class="num" style="--n: 7">7</span>
+        <span class="num" style="--n: 8">8</span>
+        <span class="num" style="--n: 9">9</span>
+        <span class="num" style="--n: 10">10</span>
+        <span class="num" style="--n: 11">11</span>
+        <span class="num" style="--n: 12">12</span>
+        <div class="center"></div> 
+        <div class="second hand"></div>
+        <div class="minute hand"></div>
+        <div class="hour hand"></div>
+      </div>
+      <div class="UI">
+        <button id="toggle-btn" title="Details">☰</button>
+        <div class="info">
+          <p class="time">00:00</p>
+          <p class="date">Weekday, 00 Month 0000</p>
+          <div class="planDiv"></div>
+          <h1 class="plansText">Plans</h1>
+          <button id="createP" title="Create a new plan zone"><span class="label">Create plan</span><span class="plus">+</span></button>
+          <div class="Plans">
+
+          </div>
+        </div>
+      </div>
+      <script src="main.js"></script>
+  </body>
+</html>
